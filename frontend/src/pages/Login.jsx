@@ -15,7 +15,7 @@ function Login() {
     try {
       const { token } = await loginUser({ email, password });
       localStorage.setItem("token", token);
-      navigate("/");
+      navigate("/dashboard");
     } catch (err) {
       setError(err.response?.data?.message || "Login failed");
     }

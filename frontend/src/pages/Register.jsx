@@ -42,7 +42,7 @@ function Login() {
     <>
       <div className="flex items-center justify-center h-screen">
         <div className="border border-white p-4 m-2 flex flex-col gap-4 max-w-xl w-3xl">
-          <form className="flex flex-col gap-2 text-white">
+          <form onSubmit={handleSubmit}  className="flex flex-col gap-2 text-white " >
             <label>Name:</label>
             <input
               type="text"
