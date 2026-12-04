@@ -11,12 +11,12 @@ use Illuminate\Validation\ValidationException;
 class AuthController extends Controller
 {
     // test purpose only
-    public function index() 
-    {
-        $users = User::all();
+    // public function index() 
+    // {
+    //     $users = User::all();
 
-        return response()->json($users);
-    }
+    //     return response()->json($users);
+    // }
     
     public function register(Request $request): JsonResponse
     {
